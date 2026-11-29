@@ -1,5 +1,14 @@
 # reg.no.02 AI ⚡
 
+![HTML](https://img.shields.io/badge/HTML-50.6%25-e34c26)
+![Python](https://img.shields.io/badge/Python-20.4%25-3776AB)
+![PowerShell](https://img.shields.io/badge/PowerShell-19.9%25-012456)
+![Shell](https://img.shields.io/badge/Shell-6.5%25-89e051)
+![Batchfile](https://img.shields.io/badge/Batchfile-2.6%25-C1F12E)
+
+![License](https://img.shields.io/badge/License-MIT-green)
+[![Stars](https://img.shields.io/github/stars/Coding-with-Akrash/offline-portable-LLMs?style=social)](https://github.com/Coding-with-Akrash/offline-portable-LLMs)
+
 **reg.no.02 AI** is a fully air-gapped, zero-dependency, plug-and-play Local AI environment designed to run seamlessly from your **local hard drive** or a **portable USB/SSD**. It bypasses complex installations natively executing large language models directly on your hardware with no internet required.
 
 With a unified architecture, you can initialize your AI models once and choose to keep them on your system or carry them with you across Windows, macOS, and Linux PCs.
