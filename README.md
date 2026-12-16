@@ -35,9 +35,6 @@ The project is structured to strictly isolate operating system executables while
 
 ```text
 [Portable USB Drive]
- ├── 📁 Android    # Native Android (Termux) installers & launchers
- ├── 📁 Linux      # Native Ubuntu/Debian offline installers & launchers
- ├── 📁 Mac        # Native macOS offline installers & launchers
  ├── 📁 Windows    # Native Windows offline automatic UI menus
  └── 📁 Shared     # Unified Data System
       ├── 📁 bin         (Holds isolated executables: ollama-windows.exe, ollama-darwin...)
